@@ -1,3 +1,5 @@
+THIS IS IN BETA!!
+
 N-RGH1
 An experimental update to GliGLi's RGH 1 for split-CB Xbox 360 phat consoles, with the goal of bringing back deterministic, repeatable non tuning RGH glitching to phat consoles by replacing the patched POST glitch anchor with Balika 011's NandChipEnableGlitch (adapted to phat consoles).
 
