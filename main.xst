@@ -1,0 +1,7 @@
+run
+-ifn main.prj
+-ifmt mixed
+-ofn main
+-ofmt NGC
+-p xc2c64a-7-vq44
+-top main
