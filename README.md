@@ -9,14 +9,16 @@ The status of this project is VERY experimental. “Deterministic” describes t
 Project goals:
   Adapt RGH 1.0 for split-CB phat Xbox 360 consoles.
   Use NAND_CE# timing rather than the original patched POST-based synchronization approach.
-  Aim for repeatable, deterministic glitch behavior instead of relying on inconsistent boot attempts.
-  Keep the implementation in VHD and UCF so the design can be inspected, modified, and built better (I'm an ameture coder).
-  Provide a repeatable Xilinx ISE build process that produces JEDEC and XSVF programming files.
+  Aim for repeatable, deterministic glitch behavior instead of relying on (potentially) inconsistent boot attempts that need tuning.
+  Keep the raw VHD source and UCF source so the design can be inspected, modified, and built better by others (I'm not a very good coder).
+  
 
   Credits:
   
-  GliGLi and Tiros (Rest_Glitch_Hack)
+  GliGLi and Tiros (for Rest_Glitch_Hack)
 
-  Balika011 (NandChipEnableGlitch
+  Balika011 (for NandChipEnableGlitch
 
-  K-e-M-e-X (Merger of GliGLi and Trios's RGH 1 and Balika011's NandChipEnableGlitch)
+  K-e-M-e-X (The merger of GliGLi and Trios's RGH 1 and Balika011's NandChipEnableGlitch)
+
+  and my good friend (for beleving in my badshit insane idea)
