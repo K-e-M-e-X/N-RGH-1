@@ -149,9 +149,9 @@ echo.
 echo Logs: 01_xst.log, 02_ngdbuild.log, 03_cpldfit.log,
 echo       04_hprep6.log, 05_impact.log, and main.rpt
 echo.
-echo IMPORTANT: File generation does not validate RGH timing or prove the design works.
-echo Do not use placeholder timing values for an actual console glitch attempt.
-echo Confirm the physical CPLD matches %DEVICE% before programming.
+echo DONE :) 
+echo 
+echo
 echo.
 pause
 exit /b 0
